@@ -10,6 +10,7 @@ I build small, practical tools: command-line utilities, local-first AI interface
 |---------|-------------|-------|
 | [foldertidy](https://github.com/T-Max021/foldertidy) | Sorts a folder into subfolders by file type or month, with a reversible log | Python |
 | [dupehunter](https://github.com/T-Max021/dupehunter) | Finds duplicate files by content using staged size and hash comparison | Python |
+| [ollama-chat-lite](https://github.com/T-Max021/ollama-chat-lite) | Private chat interface for local Ollama models, streaming and Markdown rendering | JavaScript |
 
 ### Stack
 
