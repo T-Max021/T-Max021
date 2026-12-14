@@ -11,6 +11,7 @@ I build **small, useful tools** that solve everyday problems: offline-first, fre
 | Project | What it does | Tech |
 |---------|--------------|------|
 | [foldertidy](https://github.com/T-Max021/foldertidy) | Sorts a messy folder (Downloads) into neat subfolders, with undo | Python |
+| [dupehunter](https://github.com/T-Max021/dupehunter) | Finds duplicate files by content and frees disk space | Python |
 
 *More on the way. Star a repo if it helps you ⭐*
 
