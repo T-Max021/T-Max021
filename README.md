@@ -1,27 +1,16 @@
-# Hi, I'm Dirie 👋
+## Dirie Abdirahman
 
-I build **small, useful tools** that solve everyday problems: offline-first, free, and simple enough to use in one command.
+I build small, practical tools: command-line utilities, local-first AI interfaces and developer tooling. Most of them run offline, have no heavy dependencies and come with tests and CI.
 
-🔭 **Right now:** shipping 20 open-source tools, one by one
-🤖 **Into:** local AI (Ollama), automation, personal assistants, productivity tools
-🌱 **Learning:** in public, every project here is part of the journey
+**Focus areas:** local LLMs (Ollama), automation, file and data tooling, developer productivity.
 
-## 🛠 Projects
+### Projects
 
-| Project | What it does | Tech |
-|---------|--------------|------|
-| [foldertidy](https://github.com/T-Max021/foldertidy) | Sorts a messy folder (Downloads) into neat subfolders, with undo | Python |
-| [dupehunter](https://github.com/T-Max021/dupehunter) | Finds duplicate files by content and frees disk space | Python |
+| Project | Description | Stack |
+|---------|-------------|-------|
+| [foldertidy](https://github.com/T-Max021/foldertidy) | Sorts a folder into subfolders by file type or month, with a reversible log | Python |
+| [dupehunter](https://github.com/T-Max021/dupehunter) | Finds duplicate files by content using staged size and hash comparison | Python |
 
-*More on the way. Star a repo if it helps you ⭐*
+### Stack
 
-## 🧰 Tools I use
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white)
-![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?logo=obsidian&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white)
-
-## 📊 Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=T-Max021&show_icons=true&theme=tokyonight&hide_border=true)
+Python, JavaScript, Git, GitHub Actions, Ollama, Windows and Linux.
